@@ -5,7 +5,7 @@
 
 <h1 align="center">Hi there 👋, I'm Navneet Kaur Chahal</h1>
 <p align="center">
-  <em>Software Engineer | Full-Stack Developer | AWS </em>
+  <em>Software Engineer | Java Developer | AWS </em>
 </p>
 
 
